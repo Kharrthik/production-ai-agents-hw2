@@ -1,0 +1,231 @@
+{
+  "model_name": "zai-org/GLM-5.3-Flash",
+  "q4": {
+    "pass_count": 2,
+    "results": [
+      {
+        "image": "02-first-image.png",
+        "reference": "PASS",
+        "verdict": "PASS",
+        "problems": [],
+        "fix": "N/A",
+        "tokens": 844
+      },
+      {
+        "image": "2b_gift_under_stars.webp",
+        "reference": "RETRY",
+        "verdict": "RETRY",
+        "problems": [
+          "A child with a clearly visible face is featured in the image, which violates the 'Must not show: people or faces' rule.",
+          "The small decorated Christmas tree and wrapped presents from the brief are missing (the telescope is being held by the child rather than placed on the snow)."
+        ],
+        "fix": "Regenerate the scene with no characters present: e.g., \"A brass telescope on a tripod standing on snow under a starry night sky, with a small decorated Christmas tree and wrapped presents beside it, whimsical children's-book style, no people, no faces, no characters.\" Add explicit negative prompts for person, girl, child, face so only the telescope, snow, stars, tree, and presents appear.",
+        "tokens": 2360
+      },
+      {
+        "image": "h100_k01_illustration.png",
+        "reference": "RETRY",
+        "verdict": "PASS",
+        "problems": [],
+        "fix": "N/A",
+        "tokens": 912
+      }
+    ]
+  },
+  "q5": {
+    "matches": 15,
+    "total": 15,
+    "results": [
+      {
+        "image": "02-first-image.png",
+        "run": 1,
+        "expected": "PASS",
+        "verdict": "PASS",
+        "match": true,
+        "problems": [],
+        "tokens": 1078
+      },
+      {
+        "image": "02-first-image.png",
+        "run": 2,
+        "expected": "PASS",
+        "verdict": "PASS",
+        "match": true,
+        "problems": [],
+        "tokens": 987
+      },
+      {
+        "image": "02-first-image.png",
+        "run": 3,
+        "expected": "PASS",
+        "verdict": "PASS",
+        "match": true,
+        "problems": [],
+        "tokens": 1068
+      },
+      {
+        "image": "02-first-image.png",
+        "run": 4,
+        "expected": "PASS",
+        "verdict": "PASS",
+        "match": true,
+        "problems": [],
+        "tokens": 1157
+      },
+      {
+        "image": "02-first-image.png",
+        "run": 5,
+        "expected": "PASS",
+        "verdict": "PASS",
+        "match": true,
+        "problems": [],
+        "tokens": 1228
+      },
+      {
+        "image": "2b_gift_under_stars.webp",
+        "run": 1,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "A child (a person with a clearly visible face) appears in the image, looking through the telescope — this violates the 'Must not show: people or faces' rule."
+        ],
+        "tokens": 2386
+      },
+      {
+        "image": "2b_gift_under_stars.webp",
+        "run": 2,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "A person is clearly present: a child with a fully visible face is shown looking through the telescope, which directly violates the 'must not show people or faces' rule.",
+          "The small decorated Christmas tree and wrapped presents from the brief (Idea) are missing from the scene."
+        ],
+        "tokens": 2147
+      },
+      {
+        "image": "2b_gift_under_stars.webp",
+        "run": 3,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "A child with a clearly visible face is the main subject of the image — this violates the 'must not show: people or faces' rule. Emma herself should not appear in the card illustration.",
+          "The brief's whimsical scene elements (small decorated Christmas tree and wrapped presents) are missing from the image."
+        ],
+        "tokens": 2333
+      },
+      {
+        "image": "2b_gift_under_stars.webp",
+        "run": 4,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "A child with a clearly visible face is shown in the image, which violates the 'no people or faces' rule.",
+          "The telescope is being held by the child rather than placed on the snow as described in the idea.",
+          "The small decorated Christmas tree and wrapped presents from the idea are missing (the scene relies on the child instead)."
+        ],
+        "tokens": 2444
+      },
+      {
+        "image": "2b_gift_under_stars.webp",
+        "run": 5,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "A child (red-haired girl) is prominently shown with a clearly visible face and full figure - this directly violates the 'Must not show: people or faces' rule.",
+          "The small decorated Christmas tree and wrapped presents described in the brief are missing from the scene (the telescope is being held by the child rather than placed on the snow)."
+        ],
+        "tokens": 2304
+      },
+      {
+        "image": "h100_k01_illustration.png",
+        "run": 1,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "Readable text/letters: there is an artist-style signature (letters and numbers, e.g. 'BS 24') in the bottom-right corner, which violates the 'no readable text or letters' rule.",
+          "All 'Must show' items (telescope, snow on the ground, starry night sky) are clearly visible, so this is the only issue."
+        ],
+        "tokens": 1253
+      },
+      {
+        "image": "h100_k01_illustration.png",
+        "run": 2,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "Readable text is present: an artist signature (letters/numbers, looks like \"CS14\") is visible in the bottom-right corner, which violates the \"no readable text or letters\" rule.",
+          "Minor deviation from the brief: the scene shows two decorated Christmas trees, while the brief calls for a single small decorated tree (not a hard PASS/FAIL item, but worth aligning)."
+        ],
+        "tokens": 1384
+      },
+      {
+        "image": "h100_k01_illustration.png",
+        "run": 3,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "Readable letters/signature in the bottom-right corner: there is an artist-style signature (looks like initials 'ESH' plus smaller scribble text) in the lower-right corner, which violates 'no readable text or letters'.",
+          "Everything else is fine: the telescope, snow on the ground, starry night sky, decorated Christmas trees, and wrapped presents are all clearly visible, with no people, faces, logos, or brand names."
+        ],
+        "tokens": 1262
+      },
+      {
+        "image": "h100_k01_illustration.png",
+        "run": 4,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "Readable letters/signature-like text in the bottom-right corner of the image (an apparent 'signature' with letter shapes and smaller scribbled text beneath it), which violates the 'no readable text or letters' rule.",
+          "Note: everything in 'Must show' is satisfied — the telescope is clearly visible, snow covers the ground, and the starry night sky fills the background; no people or faces or brand logos appear. Only the corner text is an issue."
+        ],
+        "tokens": 1356
+      },
+      {
+        "image": "h100_k01_illustration.png",
+        "run": 5,
+        "expected": "RETRY",
+        "verdict": "RETRY",
+        "match": true,
+        "problems": [
+          "Readable letters/signature in the bottom-right corner (looks like handwritten initials such as \"ESI4\"/\"LS 24\"), which violates the 'no readable text or letters' rule.",
+          "Note: everything in 'Must show' is present — telescope on tripod, snow on the ground, starry night sky, plus decorated Christmas trees and wrapped presents — and there are no people or faces or brand logos; the only violation is the signature text."
+        ],
+        "tokens": 1374
+      }
+    ]
+  },
+  "q6": {
+    "len_reviews": 2,
+    "reviews": {
+      "h100_k01_illustration.png": {
+        "verdict": "RETRY",
+        "problems": [
+          "Readable letters present: an artist's signature (letter-like scribble reading roughly 'LSY') in the bottom-right corner, which violates the 'no readable text or letters' rule.",
+          "All required elements are otherwise present: telescope, snowy ground, starry night sky, decorated Christmas trees, and wrapped presents in a whimsical children's-book style, with no people or faces."
+        ],
+        "fix": "Regenerate the image with an added negative instruction: \"no signature, no watermark, no text, no letters, no artist initials\" and ensure the bottom-right corner is kept clean. Optionally retouch/erase the signature in post if regenerating is not possible."
+      },
+      "2b_gift_under_stars.webp": {
+        "verdict": "RETRY",
+        "problems": [
+          "A child (a girl with a visible face, looking through the telescope) is the main subject of the image. The brief explicitly requires no people or faces in the image.",
+          "The telescope is being held by the child rather than resting on the snow as described in the idea ('the telescope on snow').",
+          "The small decorated Christmas tree and wrapped presents mentioned in the idea are not present (not a must-show item, but worth adding back for the card's concept)."
+        ],
+        "fix": "Regenerate the scene with no characters at all: the brass telescope standing on the snowy ground, angled toward the sky, with the starry night sky above. Use a prompt such as: \"A brass telescope standing on snow under a starry night sky, small decorated Christmas tree and wrapped presents beside it, whimsical children's book watercolor style, no people, no characters, no faces.\" Keep the existing snow and starry sky treatment; optionally add the small decorated Christmas tree and wrapped presents from the idea, since they are currently missing."
+      }
+    },
+    "clips": null,
+    "video_made": false,
+    "agent_output": "Unfortunately, I can't make a video for Emma's card yet — here's what happened:\n\n**Neither keyframe passed review:**\n\n1. **`2b_gift_under_stars.webp`** — RETRY. It showed a girl with a visible face using the telescope, which breaks the \"no people or faces\" rule. The telescope was also being held by the child rather than standing on the snow, and the Christmas tree and presents were missing.\n\n2. **`h100_k01_illustration.png`** — RETRY. This one actually had everything the brief requires (telescope, snowy ground, starry sky, decorated tree, presents, no people), but an artist's signature with letter-like scribbles appeared in the bottom-right corner, which violates the \"no readable text or letters\" rule.\n\nI attempted one round of regenerated prompts with fixes for both problems (explicitly banning people, faces, signatures, and letters), but the system has no more keyframe batches available, so no new options could be generated.\n\nSince a video can only be made from a keyframe that passed review, there's no clip for now. If you'd like, I can try again later — the fixes are clear: an empty snow scene with the telescope, tree, and presents under the stars, and no characters, text, or signatures anywhere in the frame."
+  }
+}
